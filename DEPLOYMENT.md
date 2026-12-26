@@ -5,10 +5,8 @@ This project is built with **React 19, Vite 8, TypeScript, and Tailwind CSS v4**
 
 ## Local Build
 ```bash
-bun install --frozen-lockfile
-# Or, if using npm (due to vite 8 / esbuild 0.25 peerOptional mismatch):
-# npm install --legacy-peer-deps
-npm run lint
+npm ci
+npx tsc --noEmit
 npm run build
 ```
 
